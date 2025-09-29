@@ -1,0 +1,9 @@
+{
+  "com_name": "master",
+  "is_test_mode": false,
+  "interval": 5,
+  "bot_token": "7819011205:AAGCnpkOV89HRFZXR-nTxZ87LULzfVdqHH0",
+  "chat_id": "-1002362160418",
+  "threshold": 80,
+  "test_screenshot_path": "C:\\Users\\kimku\\PycharmProjects\\no_waiting\\pythonProject1\\img\\screenshot\\crash_with_icon.jpg"
+}
